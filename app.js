@@ -9,7 +9,7 @@ app.use(express.json());
 
 // Conexão MySQL
 const db = mysql.createConnection({
-  host: "localhost",
+  host: "188.83.78.249",
   user: "vivgym",
   password: "Batatas19.",
   database: "viv"
@@ -121,3 +121,4 @@ app.get("/visitas/mes", (req, res) => {
 
 
 app.listen(3000, () => console.log("API a correr em http://localhost:3000"));
+
